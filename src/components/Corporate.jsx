@@ -1,37 +1,35 @@
 const badges = [
-  { icon: 'fa-rocket', label: 'Tech Startups' },
-  { icon: 'fa-building', label: 'Corporate SMEs' },
+  { icon: 'fa-rocket', label: 'Startups' },
+  { icon: 'fa-building', label: 'SMEs' },
   { icon: 'fa-box-open', label: 'Product Companies' },
-  { icon: 'fa-globe', label: 'Global Enterprises' },
+  { icon: 'fa-globe', label: 'Enterprises' },
 ];
 
 export default function Corporate() {
   return (
     <section id="corporate">
       <div className="corporate-box reveal">
-        <h2>
-          Built for <span className="gradient-text">Forward-Thinking</span> Companies
+        <span className="section-label font-space" style={{ display: 'block', marginBottom: '16px' }}>
+          Corporate Ready
+        </span>
+        <h2 style={{ fontSize: 'clamp(1.8rem, 3vw, 2.5rem)', marginBottom: '20px' }}>
+          Built for companies that move fast
         </h2>
-        <div className="corporate-highlight font-space" style={{
-          background: 'rgba(255,255,255,0.05)',
-          padding: '30px',
-          borderRadius: '20px',
-          borderLeft: '4px solid var(--accent-1)',
-          fontSize: '1.25rem',
-          maxWidth: '800px',
+        <p className="font-space" style={{
+          color: 'var(--text-secondary)',
+          fontSize: '1.05rem',
+          maxWidth: '560px',
           margin: '0 auto',
-          boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
-          lineHeight: '1.8'
+          lineHeight: '1.75'
         }}>
-          Buddy is equipped to handle complex corporate project work. We
-          seamlessly integrate with your team to deliver enterprise-grade
-          digital products that scale.
-        </div>
+          We work with teams of all sizes to deliver digital products
+          that are ready for production — not just prototypes.
+        </p>
 
         <div className="corp-badges">
           {badges.map((b) => (
-            <div className="corp-badge" key={b.label}>
-              <i className={`fas ${b.icon}`} /> <span className="font-space">{b.label}</span>
+            <div className="corp-badge font-space" key={b.label}>
+              <i className={`fas ${b.icon}`} /> <span>{b.label}</span>
             </div>
           ))}
         </div>

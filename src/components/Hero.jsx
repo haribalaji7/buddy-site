@@ -1,16 +1,14 @@
-import { useEffect, useRef, useState } from 'react';
-import Hero3D from './Hero3D';
+import { useEffect, useState } from 'react';
 
 const words = [
   'Digital Experiences',
   'Stunning Interfaces',
-  'Robust Platforms',
+  'Scalable Platforms',
   'Brand Identities',
 ];
 
 export default function Hero() {
   const [text, setText] = useState('');
-  const wrapperRef = useRef(null);
 
   useEffect(() => {
     let wordIdx = 0;
@@ -48,27 +46,29 @@ export default function Hero() {
 
   return (
     <section id="home">
-      <Hero3D />
-      <div className="hero-content" ref={wrapperRef} style={{ position: 'relative', zIndex: 1 }}>
-        <div className="badge reveal">
+      <div className="hero-content" style={{ position: 'relative', zIndex: 1 }}>
+        <div className="badge reveal font-space">
           <div className="dot"></div>
-          Premium Creative & Tech Agency
+          Available for new projects
         </div>
 
         <h1 className="hero-title reveal delay-1">
-          We Craft <br />
-          <span className="gradient-text">{text}</span>
+          We Craft<br />
+          <span style={{ color: 'var(--accent)' }}>{text}</span>
           <span className="cursor">|</span>
         </h1>
 
         <p className="hero-subtitle font-space reveal delay-2">
-          Elevating brands through high-end design, cutting-edge development, and
-          strategic innovation. We don't just build websites — we create digital masterpieces.
+          A design & engineering agency that turns ambitious ideas into
+          polished digital products — thoughtfully crafted, pixel by pixel.
         </p>
 
         <div className="hero-btns reveal delay-3">
-          <a href="#contact" className="btn-primary">
-            Start a Project <i className="fas fa-arrow-right" style={{marginLeft: '8px'}} />
+          <a href="#contact" className="btn-primary font-space">
+            Start a Project <i className="fas fa-arrow-right" style={{marginLeft: '8px', fontSize: '0.85rem'}} />
+          </a>
+          <a href="#services" className="btn-secondary font-space">
+            Our Services
           </a>
         </div>
       </div>

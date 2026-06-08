@@ -2,32 +2,32 @@ const services = [
   {
     icon: 'fa-wand-magic-sparkles',
     title: 'UI/UX Design',
-    desc: 'Bespoke wireframing, high-fidelity Figma prototypes, and scalable design systems built for seamless user experiences.',
+    desc: 'Clean wireframes, Figma prototypes, and design systems that prioritize usability and clarity.',
   },
   {
     icon: 'fa-code',
     title: 'Web Development',
-    desc: 'Custom high-performance web applications, animated landing pages, and interactive portfolios crafted with React & Vite.',
+    desc: 'Fast, responsive websites and web apps built with modern tools like React, Next.js, and Vite.',
   },
   {
     icon: 'fa-mobile-screen',
-    title: 'Mobile App Dev',
-    desc: 'Cross-platform iOS and Android applications delivering native-like performance and intuitive interfaces.',
+    title: 'Mobile Apps',
+    desc: 'Cross-platform iOS and Android apps with smooth performance and intuitive interfaces.',
   },
   {
     icon: 'fa-chart-pie',
     title: 'Digital Marketing',
-    desc: 'Data-driven SEO, engaging social media campaigns, targeted paid ads, and comprehensive brand strategy.',
+    desc: 'SEO, social media, and ad campaigns grounded in real data — not guesswork.',
   },
   {
     icon: 'fa-server',
     title: 'Backend Systems',
-    desc: 'Robust, scalable APIs and database architectures ensuring your digital product runs flawlessly under heavy load.',
+    desc: 'Reliable APIs and databases designed to scale with your business.',
   },
   {
     icon: 'fa-briefcase',
-    title: 'Corporate Project Work',
-    desc: 'End-to-end execution of complex corporate projects, seamlessly integrating with enterprise teams to build products that scale.',
+    title: 'Corporate Projects',
+    desc: 'End-to-end execution for complex projects — we integrate with your team seamlessly.',
   },
 ];
 
@@ -35,12 +35,13 @@ export default function Services() {
   return (
     <section id="services">
       <div className="section-header reveal">
+        <span className="section-label font-space">Our Expertise</span>
         <h2 className="section-title">
-          Our <span className="gradient-text">Expertise</span>
+          What We Do
         </h2>
         <p className="section-subtitle font-space">
-          End-to-end digital solutions meticulously crafted to elevate your business and
-          outshine the competition.
+          Straightforward digital solutions — designed with care,
+          built with precision.
         </p>
       </div>
 
@@ -50,7 +51,9 @@ export default function Services() {
             className={`service-card reveal delay-${(i % 3) + 1}`}
             key={s.title}
           >
-            <i className={`fas ${s.icon} service-icon`} />
+            <div className="service-icon">
+              <i className={`fas ${s.icon}`} />
+            </div>
             <h3>{s.title}</h3>
             <p className="font-space">{s.desc}</p>
           </div>

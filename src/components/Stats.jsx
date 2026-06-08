@@ -52,11 +52,11 @@ export default function Stats() {
         </div>
         <div className="stat-item">
           <Counter target={30} />
-          <p className="font-space">Global Clients</p>
+          <p className="font-space">Happy Clients</p>
         </div>
         <div className="stat-item">
           <Counter target={2} suffix="" />
-          <p className="font-space">Visionary Founders</p>
+          <p className="font-space">Founders</p>
         </div>
         <div className="stat-item">
           <h2>100%</h2>

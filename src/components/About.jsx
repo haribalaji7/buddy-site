@@ -2,28 +2,28 @@ export default function About() {
   return (
     <section id="about">
       <div className="section-header reveal">
+        <span className="section-label font-space">Who We Are</span>
         <h2 className="section-title">
-          Who is <span className="gradient-text">Buddy</span>
+          Meet Buddy
         </h2>
         <p className="section-subtitle font-space">
-          A passionate creative tech agency delivering premium digital solutions for
-          the modern web.
+          A small team with big ambitions — designing and building digital
+          products that actually work.
         </p>
       </div>
 
       <div className="about-grid">
         <div className="about-text reveal">
-          <h3>We Build. We Design. We Deliver.</h3>
+          <h3>We build things<br />that matter.</h3>
           <p className="font-space">
-            Buddy was forged with a singular vision: to bridge the gap between
-            stunning aesthetic design and robust technical functionality. We
-            believe that every digital touchpoint should leave a lasting
-            impression.
+            Buddy started with a simple idea: great design and solid engineering
+            shouldn't be exclusive to big budgets. We bring that same quality to
+            every project, big or small.
           </p>
           <p className="font-space">
-            As a premium creative tech agency, we specialize in crafting bespoke
-            websites, intuitive applications, and cohesive brand identities that
-            not only look exceptional but perform flawlessly under the hood.
+            We specialize in websites, web apps, mobile apps, and brand identity.
+            Our focus is on clarity, usability, and results — nothing more,
+            nothing less.
           </p>
         </div>
 
@@ -33,7 +33,7 @@ export default function About() {
             <div className="founder-info">
               <h4>S G L Alith Prabu</h4>
               <p>Founder</p>
-              <span className="font-space" style={{color: 'var(--text-secondary)', fontSize: '0.9rem'}}>Visionary Designer & Strategist</span>
+              <span className="font-space" style={{color: 'var(--text-secondary)', fontSize: '0.85rem'}}>Design & Strategy</span>
             </div>
           </div>
 
@@ -42,7 +42,7 @@ export default function About() {
             <div className="founder-info">
               <h4>V Hari Balaji</h4>
               <p>Founder</p>
-              <span className="font-space" style={{color: 'var(--text-secondary)', fontSize: '0.9rem'}}>Lead Developer & Tech Architect</span>
+              <span className="font-space" style={{color: 'var(--text-secondary)', fontSize: '0.85rem'}}>Development & Architecture</span>
             </div>
           </div>
         </div>
